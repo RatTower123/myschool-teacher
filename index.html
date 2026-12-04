@@ -89,7 +89,7 @@ function showConnected(profile,user){
  el("profileFullName").textContent=name;el("profileEmailText").textContent=user.email||"Аккаунт mySCHOOL";
  el("profileAvatar").textContent=initials;el("topAvatar").textContent=initials;el("topAccountName").textContent=name;
  el("profileRole").textContent=name;el("profilePosition").textContent=role;
- el("profileStudent").textContent=profile.studentId?"Связь с записью ученика установлена":"Не привязана";
+ el("profileStudent").textContent=position;
  el("profileSync").textContent="Подключено · обновляется автоматически";
  el("homeRoleValue").textContent=role;el("homePositionValue").textContent="Должность: "+position+" · Данные синхронизируются с mySCHOOL.";
 }
